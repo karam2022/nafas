@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <em>A voice capture framework for AI-assisted writing.<br>Two files. One makes the AI learn how you write. The other checks if it actually did.</em>
+  <em>Two files. One teaches AI how you actually write. The other checks if it learned.</em>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ Built for writers who use AI but don't want to sound like it. Built especially f
 
 **`nafas.md`** — The voice framework.
 
-A guided process for collecting your writing samples, identifying your patterns, and building a voice reference file that any AI can use as context. Covers rhythm, metaphor domains, emotional register, opening/closing patterns, code-switching, and a kill list of 100+ AI vocabulary words and structural patterns backed by academic research.
+A guided process for collecting your writing samples and identifying your patterns. Covers rhythm, metaphor, emotional register, code-switching. Includes a kill list of 100+ AI vocabulary words backed by academic research.
 
 <br>
 
@@ -167,7 +167,7 @@ Both files work as system prompts or context files. Feed your completed nafas fi
 
 ## Why this exists
 
-AI writes like a committee. Correct, balanced, and empty. It avoids risk, hedges every claim, and produces text that could have been written by anyone about anything. The voice disappears.
+AI writes like a committee. Technically correct and completely empty. It avoids risk, hedges every claim, and produces text that could have been written by anyone about anything. The voice disappears.
 
 For Arabic speakers, the problem is worse. AI flattens diglossia (the spectrum between dialect and fusha), drops code-switching patterns that carry identity, and strips out the oral tradition rhythms that shape how many of us actually write.
 
@@ -213,7 +213,7 @@ If you've built a nafas file for a language other than Arabic or English and wan
 
 This work didn't come from nowhere. The kill list, the detection heuristics, and the structural patterns all build on research and tools that other people made public:
 
-**[Antislop](https://github.com/sam-paech/antislop-sampler)** by Sam Paech — the most rigorous slop analysis out there. Trigram patterns overrepresented up to 85,000x in AI text. The antislop sampler catches patterns at generation time; we catch them at review time. Same enemy, different angle.
+**[Antislop](https://github.com/sam-paech/antislop-sampler)** by Sam Paech — the deepest slop analysis I've seen. Trigram patterns overrepresented up to 85,000x in AI text. The antislop sampler catches patterns at generation time; we catch them at review time. Same enemy, different angle.
 
 **[EQ-Bench Creative Writing Bench](https://github.com/EQ-bench/creative-writing-bench)** and the **[Slop Score](https://eqbench.com/slop-score.html)** — the methodology for weighting diagnostic patterns. Their finding that "not just X but Y" carries 25% diagnostic value is why we treat it as fatal.
 
