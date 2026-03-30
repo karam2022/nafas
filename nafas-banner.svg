@@ -1,0 +1,281 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <defs>
+    <!-- Warm gradient background -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0f07"/>
+      <stop offset="40%" stop-color="#2a1810"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+
+    <!-- Amber glow -->
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#d4a04a" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#b8860b" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Star gold gradient -->
+    <linearGradient id="starGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8c36a"/>
+      <stop offset="50%" stop-color="#d4a04a"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </linearGradient>
+
+    <!-- Teal accent gradient -->
+    <linearGradient id="tealAccent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a9d8f" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#1a6b62" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <!-- 8-pointed Damascene star -->
+    <g id="damasceneStar">
+      <!-- Two overlapping squares rotated 45 degrees -->
+      <rect x="-30" y="-30" width="60" height="60" fill="none" stroke="url(#starGold)" stroke-width="1.2" opacity="0.5"/>
+      <rect x="-30" y="-30" width="60" height="60" fill="none" stroke="url(#starGold)" stroke-width="1.2" opacity="0.5" transform="rotate(45)"/>
+      <!-- Inner detail -->
+      <rect x="-12" y="-12" width="24" height="24" fill="none" stroke="url(#starGold)" stroke-width="0.8" opacity="0.35"/>
+      <rect x="-12" y="-12" width="24" height="24" fill="none" stroke="url(#starGold)" stroke-width="0.8" opacity="0.35" transform="rotate(45)"/>
+    </g>
+
+    <!-- Small decorative star -->
+    <g id="smallStar">
+      <rect x="-14" y="-14" width="28" height="28" fill="none" stroke="url(#starGold)" stroke-width="0.7" opacity="0.3"/>
+      <rect x="-14" y="-14" width="28" height="28" fill="none" stroke="url(#starGold)" stroke-width="0.7" opacity="0.3" transform="rotate(45)"/>
+    </g>
+
+    <!-- Tiny star for texture -->
+    <g id="tinyStar">
+      <rect x="-7" y="-7" width="14" height="14" fill="none" stroke="url(#starGold)" stroke-width="0.5" opacity="0.18"/>
+      <rect x="-7" y="-7" width="14" height="14" fill="none" stroke="url(#starGold)" stroke-width="0.5" opacity="0.18" transform="rotate(45)"/>
+    </g>
+
+    <!-- Large central star for hero element -->
+    <g id="heroStar">
+      <!-- Outer star -->
+      <polygon points="0,-100 26,-38 95,-31 42,19 54,88 0,55 -54,88 -42,19 -95,-31 -26,-38"
+               fill="none" stroke="url(#starGold)" stroke-width="2" opacity="0.15"/>
+      <!-- Two overlapping squares forming 8-pointed star -->
+      <rect x="-70" y="-70" width="140" height="140" fill="none" stroke="url(#starGold)" stroke-width="1.8" opacity="0.25"/>
+      <rect x="-70" y="-70" width="140" height="140" fill="none" stroke="url(#starGold)" stroke-width="1.8" opacity="0.25" transform="rotate(45)"/>
+      <!-- Mid ring -->
+      <rect x="-50" y="-50" width="100" height="100" fill="none" stroke="url(#starGold)" stroke-width="1.4" opacity="0.2"/>
+      <rect x="-50" y="-50" width="100" height="100" fill="none" stroke="url(#starGold)" stroke-width="1.4" opacity="0.2" transform="rotate(45)"/>
+      <!-- Inner ring -->
+      <rect x="-29" y="-29" width="58" height="58" fill="none" stroke="url(#starGold)" stroke-width="1.2" opacity="0.35"/>
+      <rect x="-29" y="-29" width="58" height="58" fill="none" stroke="url(#starGold)" stroke-width="1.2" opacity="0.35" transform="rotate(45)"/>
+      <!-- Core -->
+      <circle cx="0" cy="0" r="12" fill="none" stroke="url(#starGold)" stroke-width="1" opacity="0.4"/>
+      <circle cx="0" cy="0" r="4" fill="#d4a04a" opacity="0.3"/>
+    </g>
+
+    <!-- Geometric border pattern -->
+    <pattern id="borderPattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect x="10" y="10" width="20" height="20" fill="none" stroke="#d4a04a" stroke-width="0.5" opacity="0.15" transform="rotate(45 20 20)"/>
+    </pattern>
+
+    <!-- Interlocking pattern for background texture -->
+    <pattern id="interlockPattern" x="0" y="0" width="80" height="80" patternUnits="userSpaceOnUse">
+      <!-- Octagon approximation -->
+      <polygon points="24,0 56,0 80,24 80,56 56,80 24,80 0,56 0,24" fill="none" stroke="#d4a04a" stroke-width="0.4" opacity="0.06"/>
+      <!-- Cross connector -->
+      <line x1="0" y1="40" x2="80" y2="40" stroke="#d4a04a" stroke-width="0.3" opacity="0.04"/>
+      <line x1="40" y1="0" x2="40" y2="80" stroke="#d4a04a" stroke-width="0.3" opacity="0.04"/>
+    </pattern>
+
+    <!-- Breathing animation for central glow -->
+    <animate id="breathe" attributeName="opacity" values="0.2;0.35;0.2" dur="4s" repeatCount="indefinite"/>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="640" fill="url(#bg)"/>
+
+  <!-- Subtle geometric texture across entire background -->
+  <rect width="1280" height="640" fill="url(#interlockPattern)"/>
+
+  <!-- Central warm glow -->
+  <ellipse cx="640" cy="300" rx="500" ry="350" fill="url(#glow)">
+    <animate attributeName="rx" values="500;520;500" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="ry" values="350;360;350" dur="6s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Decorative border lines -->
+  <rect x="30" y="30" width="1220" height="580" rx="2" fill="none" stroke="#d4a04a" stroke-width="0.5" opacity="0.15"/>
+  <rect x="38" y="38" width="1204" height="564" rx="2" fill="none" stroke="#d4a04a" stroke-width="0.3" opacity="0.1"/>
+
+  <!-- Corner ornaments: top-left -->
+  <g transform="translate(60, 60)">
+    <use href="#damasceneStar" transform="scale(0.6)"/>
+  </g>
+  <!-- Corner ornaments: top-right -->
+  <g transform="translate(1220, 60)">
+    <use href="#damasceneStar" transform="scale(0.6)"/>
+  </g>
+  <!-- Corner ornaments: bottom-left -->
+  <g transform="translate(60, 580)">
+    <use href="#damasceneStar" transform="scale(0.6)"/>
+  </g>
+  <!-- Corner ornaments: bottom-right -->
+  <g transform="translate(1220, 580)">
+    <use href="#damasceneStar" transform="scale(0.6)"/>
+  </g>
+
+  <!-- Background star field: left cluster -->
+  <use href="#smallStar" transform="translate(150, 180)"/>
+  <use href="#smallStar" transform="translate(220, 280)"/>
+  <use href="#smallStar" transform="translate(120, 400)"/>
+  <use href="#tinyStar" transform="translate(180, 130)"/>
+  <use href="#tinyStar" transform="translate(250, 200)"/>
+  <use href="#tinyStar" transform="translate(160, 330)"/>
+  <use href="#tinyStar" transform="translate(200, 470)"/>
+  <use href="#tinyStar" transform="translate(280, 380)"/>
+  <use href="#tinyStar" transform="translate(130, 520)"/>
+
+  <!-- Background star field: right cluster -->
+  <use href="#smallStar" transform="translate(1130, 180)"/>
+  <use href="#smallStar" transform="translate(1060, 280)"/>
+  <use href="#smallStar" transform="translate(1160, 400)"/>
+  <use href="#tinyStar" transform="translate(1100, 130)"/>
+  <use href="#tinyStar" transform="translate(1030, 200)"/>
+  <use href="#tinyStar" transform="translate(1120, 330)"/>
+  <use href="#tinyStar" transform="translate(1080, 470)"/>
+  <use href="#tinyStar" transform="translate(1000, 380)"/>
+  <use href="#tinyStar" transform="translate(1150, 520)"/>
+
+  <!-- Scattered tiny stars across middle -->
+  <use href="#tinyStar" transform="translate(350, 150)"/>
+  <use href="#tinyStar" transform="translate(450, 120)"/>
+  <use href="#tinyStar" transform="translate(550, 160)"/>
+  <use href="#tinyStar" transform="translate(730, 160)"/>
+  <use href="#tinyStar" transform="translate(830, 120)"/>
+  <use href="#tinyStar" transform="translate(930, 150)"/>
+  <use href="#tinyStar" transform="translate(350, 520)"/>
+  <use href="#tinyStar" transform="translate(500, 540)"/>
+  <use href="#tinyStar" transform="translate(780, 540)"/>
+  <use href="#tinyStar" transform="translate(930, 520)"/>
+
+  <!-- ========== CENTRAL HERO COMPOSITION ========== -->
+
+  <!-- Large hero Damascene star behind everything -->
+  <use href="#heroStar" transform="translate(640, 280)"/>
+
+  <!-- Secondary decorative ring of stars -->
+  <use href="#damasceneStar" transform="translate(640, 140) scale(0.5)"/>
+  <use href="#damasceneStar" transform="translate(640, 420) scale(0.5)"/>
+  <use href="#damasceneStar" transform="translate(480, 280) scale(0.5)"/>
+  <use href="#damasceneStar" transform="translate(800, 280) scale(0.5)"/>
+
+  <!-- Diagonal ring stars -->
+  <use href="#smallStar" transform="translate(530, 180) scale(0.8)"/>
+  <use href="#smallStar" transform="translate(750, 180) scale(0.8)"/>
+  <use href="#smallStar" transform="translate(530, 380) scale(0.8)"/>
+  <use href="#smallStar" transform="translate(750, 380) scale(0.8)"/>
+
+  <!-- Connecting geometric lines between stars -->
+  <line x1="530" y1="180" x2="750" y2="180" stroke="#d4a04a" stroke-width="0.5" opacity="0.12"/>
+  <line x1="530" y1="380" x2="750" y2="380" stroke="#d4a04a" stroke-width="0.5" opacity="0.12"/>
+  <line x1="530" y1="180" x2="530" y2="380" stroke="#d4a04a" stroke-width="0.5" opacity="0.12"/>
+  <line x1="750" y1="180" x2="750" y2="380" stroke="#d4a04a" stroke-width="0.5" opacity="0.12"/>
+
+  <!-- ========== ARABIC TEXT: نَفَس ========== -->
+  <!-- Hand-drawn Arabic letterforms as paths for "نَفَس" -->
+
+  <g transform="translate(640, 260)" opacity="0.95">
+    <!-- نَفَس rendered large and prominent -->
+    <!-- Using system Arabic font with fallback approach -->
+    <text x="0" y="0"
+          font-family="'Geeza Pro', 'Arabic Typesetting', 'Traditional Arabic', 'Noto Naskh Arabic', serif"
+          font-size="120"
+          font-weight="700"
+          fill="#e8c36a"
+          text-anchor="middle"
+          dominant-baseline="central"
+          direction="rtl"
+          letter-spacing="4">نَفَس</text>
+
+    <!-- Subtle text shadow / depth -->
+    <text x="2" y="2"
+          font-family="'Geeza Pro', 'Arabic Typesetting', 'Traditional Arabic', 'Noto Naskh Arabic', serif"
+          font-size="120"
+          font-weight="700"
+          fill="#1a0f07"
+          text-anchor="middle"
+          dominant-baseline="central"
+          direction="rtl"
+          letter-spacing="4"
+          opacity="0.5">نَفَس</text>
+
+    <!-- Foreground text on top -->
+    <text x="0" y="0"
+          font-family="'Geeza Pro', 'Arabic Typesetting', 'Traditional Arabic', 'Noto Naskh Arabic', serif"
+          font-size="120"
+          font-weight="700"
+          fill="url(#starGold)"
+          text-anchor="middle"
+          dominant-baseline="central"
+          direction="rtl"
+          letter-spacing="4">نَفَس</text>
+  </g>
+
+  <!-- ========== LATIN TEXT: Nafas ========== -->
+  <text x="640" y="370"
+        font-family="'Georgia', 'Palatino', 'Times New Roman', serif"
+        font-size="42"
+        font-weight="400"
+        fill="#c4956a"
+        text-anchor="middle"
+        letter-spacing="14"
+        opacity="0.8">N A F A S</text>
+
+  <!-- Decorative line separator -->
+  <line x1="520" y1="400" x2="760" y2="400" stroke="#d4a04a" stroke-width="0.8" opacity="0.3"/>
+  <circle cx="520" cy="400" r="2" fill="#d4a04a" opacity="0.4"/>
+  <circle cx="640" cy="400" r="2" fill="#d4a04a" opacity="0.4"/>
+  <circle cx="760" cy="400" r="2" fill="#d4a04a" opacity="0.4"/>
+
+  <!-- ========== TAGLINE ========== -->
+  <!-- Arabic tagline -->
+  <text x="640" y="445"
+        font-family="'Geeza Pro', 'Arabic Typesetting', 'Traditional Arabic', 'Noto Naskh Arabic', serif"
+        font-size="24"
+        fill="#2a9d8f"
+        text-anchor="middle"
+        direction="rtl"
+        opacity="0.7">نص يتنفس</text>
+
+  <!-- English tagline -->
+  <text x="640" y="478"
+        font-family="'Georgia', 'Palatino', 'Times New Roman', serif"
+        font-size="16"
+        fill="#8faba6"
+        text-anchor="middle"
+        letter-spacing="6"
+        font-style="italic"
+        opacity="0.55">text that breathes</text>
+
+  <!-- ========== SUBTITLE ========== -->
+  <text x="640" y="530"
+        font-family="'SF Mono', 'Menlo', 'Consolas', monospace"
+        font-size="12"
+        fill="#6b7280"
+        text-anchor="middle"
+        letter-spacing="3"
+        opacity="0.45">VOICE CAPTURE FRAMEWORK FOR AI-ASSISTED WRITING</text>
+
+  <!-- ========== DECORATIVE BOTTOM BORDER ========== -->
+  <!-- Row of tiny stars along bottom -->
+  <use href="#tinyStar" transform="translate(340, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(400, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(460, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(520, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(580, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(640, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(700, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(760, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(820, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(880, 580) scale(0.7)"/>
+  <use href="#tinyStar" transform="translate(940, 580) scale(0.7)"/>
+
+  <!-- Subtle teal accent lines at top and bottom -->
+  <line x1="400" y1="32" x2="880" y2="32" stroke="#2a9d8f" stroke-width="1" opacity="0.15"/>
+  <line x1="400" y1="608" x2="880" y2="608" stroke="#2a9d8f" stroke-width="1" opacity="0.15"/>
+</svg>
