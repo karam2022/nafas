@@ -209,6 +209,28 @@ If you've built a nafas file for a language other than Arabic or English and wan
 
 <br>
 
+## Standing on
+
+This work didn't come from nowhere. The kill list, the detection heuristics, and the structural patterns all build on research and tools that other people made public:
+
+**[Antislop](https://github.com/sam-paech/antislop-sampler)** by Sam Paech — the most rigorous slop analysis out there. Trigram patterns overrepresented up to 85,000x in AI text. The antislop sampler catches patterns at generation time; we catch them at review time. Same enemy, different angle.
+
+**[EQ-Bench Creative Writing Bench](https://github.com/EQ-bench/creative-writing-bench)** and the **[Slop Score](https://eqbench.com/slop-score.html)** — the methodology for weighting diagnostic patterns. Their finding that "not just X but Y" carries 25% diagnostic value is why we treat it as fatal.
+
+**[GPTZero](https://gptzero.me)** — the burstiness and perplexity research, and the 3.3M text corpus that gave us the overrepresentation multipliers. When we say "delve" is 50x overrepresented, that number comes from their work.
+
+**[Wikipedia: Signs of AI Writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)** — a 15,000-word community guide maintained by [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup). Volunteer editors cleaning AI contamination out of an encyclopedia, one article at a time. They wrote the field guide.
+
+**Andrew Gray** — ["Chatbot Influence on Scientific Writing"](https://doi.org/10.1038/s41598-024-64414-7) (Nature, 2024). The paper that proved "meticulous," "commendable," and "intricate" spiked 59-137% in scientific literature after ChatGPT.
+
+**[Justin Blackman](https://justinblackman.com/voiceguides/)** — Brand Ventriloquism. A professional ghostwriter who figured out that the most useful question you can ask a client is "mark every word you'd never say." The negative list in nafas comes from that insight.
+
+<br>
+
+---
+
+<br>
+
 ## Built with نَفَس
 
 If nafas shapes how your project writes, you can add this badge to your README:

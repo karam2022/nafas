@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;display=swap');
+  </style>
   <defs>
     <!-- Warm gradient background -->
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -176,45 +179,13 @@
   <line x1="530" y1="180" x2="530" y2="380" stroke="#d4a04a" stroke-width="0.5" opacity="0.12"/>
   <line x1="750" y1="180" x2="750" y2="380" stroke="#d4a04a" stroke-width="0.5" opacity="0.12"/>
 
-  <!-- ========== ARABIC TEXT: نَفَس ========== -->
-  <!-- Hand-drawn Arabic letterforms as paths for "نَفَس" -->
+  <!-- ========== ARABIC TEXT: نفس ========== -->
+  <!-- Hand-drawn Arabic letterforms as paths for "نفس" -->
 
-  <g transform="translate(640, 260)" opacity="0.95">
-    <!-- نَفَس rendered large and prominent -->
-    <!-- Using system Arabic font with fallback approach -->
-    <text x="0" y="0"
-          font-family="'Geeza Pro', 'Arabic Typesetting', 'Traditional Arabic', 'Noto Naskh Arabic', serif"
-          font-size="120"
-          font-weight="700"
-          fill="#e8c36a"
-          text-anchor="middle"
-          dominant-baseline="central"
-          direction="rtl"
-          letter-spacing="4">نَفَس</text>
-
-    <!-- Subtle text shadow / depth -->
-    <text x="2" y="2"
-          font-family="'Geeza Pro', 'Arabic Typesetting', 'Traditional Arabic', 'Noto Naskh Arabic', serif"
-          font-size="120"
-          font-weight="700"
-          fill="#1a0f07"
-          text-anchor="middle"
-          dominant-baseline="central"
-          direction="rtl"
-          letter-spacing="4"
-          opacity="0.5">نَفَس</text>
-
-    <!-- Foreground text on top -->
-    <text x="0" y="0"
-          font-family="'Geeza Pro', 'Arabic Typesetting', 'Traditional Arabic', 'Noto Naskh Arabic', serif"
-          font-size="120"
-          font-weight="700"
-          fill="url(#starGold)"
-          text-anchor="middle"
-          dominant-baseline="central"
-          direction="rtl"
-          letter-spacing="4">نَفَس</text>
-  </g>
+  <!-- نفس hero title -->
+  <foreignObject x="340" y="190" width="600" height="150">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="text-align:center;font-family:'Amiri','Geeza Pro','Traditional Arabic',serif;font-size:120px;font-weight:700;color:#e8c36a;opacity:0.95;direction:rtl;line-height:1;">نفس</div>
+  </foreignObject>
 
   <!-- ========== LATIN TEXT: Nafas ========== -->
   <text x="640" y="370"
@@ -234,13 +205,9 @@
 
   <!-- ========== TAGLINE ========== -->
   <!-- Arabic tagline -->
-  <text x="640" y="445"
-        font-family="'Geeza Pro', 'Arabic Typesetting', 'Traditional Arabic', 'Noto Naskh Arabic', serif"
-        font-size="24"
-        fill="#2a9d8f"
-        text-anchor="middle"
-        direction="rtl"
-        opacity="0.7">نص يتنفس</text>
+  <foreignObject x="440" y="422" width="400" height="40">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="text-align:center;font-family:'Amiri','Geeza Pro','Traditional Arabic',serif;font-size:24px;color:#2a9d8f;opacity:0.7;direction:rtl;">نص يتنفس</div>
+  </foreignObject>
 
   <!-- English tagline -->
   <text x="640" y="478"
