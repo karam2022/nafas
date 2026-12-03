@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <em>Two files. One teaches AI how you actually write. The other checks if it learned.</em>
+  <em>Three files. One teaches AI how you write. One keeps the words yours. One checks the result.</em>
 </p>
 
 <p align="center">
@@ -32,6 +32,12 @@ A guided process for collecting your writing samples and identifying your patter
 
 <br>
 
+**`baydar.md`** — The threshing floor.
+
+A bank of your own sentences and a way to build a piece from them: you answer a few questions, the AI arranges your answers and adds as little as it can. We added it after a test showed that AI text written from a voice file still reads as AI, and text made of the writer's own sentences doesn't. The test is in the file.
+
+<br>
+
 **`ghirbal.md`** — The sieve.
 
 An 8-angle review protocol modeled on the Damascene star (النجمة الشامية). Pass any AI-generated text through it. Each angle checks a different dimension: voice, rhythm, body, purity, substance, structure, soul, ground. Rates output as **ردّه** (send it back), **قريب** (close), or **تمام** (ships).
@@ -47,11 +53,11 @@ An 8-angle review protocol modeled on the Damascene star (النجمة الشا�
 **Step 1: Build your nafas.**
 Open `nafas.md`. Follow the prompts. Collect 5,000+ words of your actual writing (emails, posts, WhatsApp messages, articles). Fill in every section. Save the result.
 
-**Step 2: Write something.**
-Give your AI the completed nafas file as context. Ask it to draft whatever you need.
+**Step 2: Bring your own grain.**
+Open `baydar.md`. Have your AI ask you a few questions about the piece and answer them the way you'd text a friend. Give it the completed nafas file and your answers, and ask it to arrange them. It orders and cuts. It doesn't write for you.
 
 **Step 3: Run the ghirbal.**
-Pass the draft through `ghirbal.md`. The 8 angles will catch what's off. Fix it, run again. 3 passes max.
+Pass the draft through `ghirbal.md`. It first asks whose sentences these are, then the 8 angles catch what's off. Fix it, run again. 3 passes max.
 
 <br>
 
@@ -136,14 +142,15 @@ Pass the draft through `ghirbal.md`. The 8 angles will catch what's off. Fix it,
 
 ### Claude Code
 
-Copy both files into your commands directory:
+Copy the three files into your commands directory:
 
 ```bash
 cp nafas.md ~/.claude/commands/nafas.md
+cp baydar.md ~/.claude/commands/baydar.md
 cp ghirbal.md ~/.claude/commands/ghirbal.md
 ```
 
-Then invoke with `/nafas` to build your voice file, `/ghirbal` to review output.
+Then invoke with `/nafas` to build your voice file, `/baydar` to assemble a piece from your own words, `/ghirbal` to review output.
 
 For the voice file itself, once you've built it using the nafas framework, save it where it loads automatically as context:
 
@@ -172,6 +179,18 @@ AI writes like a committee. Technically correct and completely empty. It avoids 
 For Arabic speakers, the problem is worse. AI flattens diglossia (the spectrum between dialect and fusha), drops code-switching patterns that carry identity, and strips out the oral tradition rhythms that shape how many of us actually write.
 
 Nafas and the ghirbal are tools for pushing back. Build your voice reference. Then hold the AI accountable to it.
+
+<br>
+
+---
+
+<br>
+
+## What this does and doesn't do
+
+A voice file and a kill list make AI text better. They don't make it pass as yours. In our own test (Pangram 4.1, 3 December 2026, one run each, English), a draft the AI wrote in the writer's style scored 95 to 100% AI, and a piece assembled from the writer's own sentences scored 100% human. Details and limits are in `baydar.md`. Arabic is untested.
+
+If a form asks you to state the work is yours alone or made without AI, write it alone.
 
 <br>
 

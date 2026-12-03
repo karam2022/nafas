@@ -19,6 +19,18 @@ The ghirbal has 8 holes, like the 8 points of the Damascene star (النجمة �
 
 ---
 
+## Before the Sieve: Whose Wheat Is This?
+
+Ask one question before the 8 angles: who composed these sentences?
+
+- Mark each sentence as the writer's own (copied from their answers or their bank, see `baydar.md`) or as glue the AI added.
+- If more than about a fifth of the words are glue, send it back to the baydar. The writer answers another question or two, and the piece is assembled again.
+- A draft the AI wrote from the nafas file alone can pass every angle below and still read as machine-made, to a detector and to a friend. We tested this; the result is in `baydar.md`.
+
+The 8 angles check quality. This step checks whose it is. Do it first.
+
+---
+
 ## The 8 Angles | ثمان زوايا
 
 ### 1. الصوت | Voice
@@ -133,6 +145,8 @@ When reporting results, be specific. "The tone is off" tells the writer nothing.
 
 ```
 RATING: [ردّه / قريب / تمام]
+
+PROVENANCE: [share of words that are the writer's own] — [glue sentences, quoted]
 
 ANGLE 1 (الصوت): [pass/fail] — [specific observation]
 ANGLE 2 (الإيقاع): [pass/fail] — [specific observation]
