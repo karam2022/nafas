@@ -13,8 +13,8 @@ The ghirbal has 8 holes, like the 8 points of the Damascene star (النجمة �
 1. Take the output you want to review
 2. Load the writer's **nafas file** (their voice reference, built using `nafas.md`)
 3. Pass the output through all 8 angles below
-4. Rate: **تراب (Dust)**, **حَب (Grain)**, or **ذهب (Gold)**
-5. If below Gold: fix the issues, run again
+4. Rate: **ردّه (send it back)**, **قريب (close)**, or **تمام (ships)**
+5. If below تمام: fix the issues, run again
 6. 3 passes maximum. After that, the best version ships with a note on what to watch for
 
 ---
@@ -129,7 +129,7 @@ All 8 angles pass. The text sounds like the person. The rhythm breathes. The bod
 
 ## Feedback Format
 
-When reporting results, be specific. "The tone is off" is dust-level feedback. Name the angle, quote the text, cite the rule.
+When reporting results, be specific. "The tone is off" tells the writer nothing. Name the angle, quote the text, cite the rule.
 
 ```
 RATING: [ردّه / قريب / تمام]
