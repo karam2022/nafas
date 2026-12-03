@@ -218,7 +218,8 @@ Some things to pay attention to:
 
 1. Fill in every section with your own writing and observations
 2. Feed the completed nafas file to any AI you're working with as context/system prompt
-3. Run the **Ghirbal** (غربال) on anything the AI produces to check it against your nafas
-4. Update the file as your voice evolves. Nafas is alive; it changes.
+3. For anything that goes out under your name, start from your own sentences: see the **Baydar** (بيدر)
+4. Run the **Ghirbal** (غربال) on the result to check it against your nafas
+5. Update the file as your voice evolves. Nafas is alive; it changes.
 
 The goal is not for AI to become you. The goal is for AI to stop being so obviously not you.
